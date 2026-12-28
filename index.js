@@ -15,7 +15,7 @@ module.exports = async (req, res) => {
         return;
     }
 
-    const TARGET_DOMAIN = 'https://taraftarium24-244.top';
+    const TARGET_DOMAIN = 'https://ardaspor48.top/';
     const HEADERS = {
         'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36',
         'Referer': `${TARGET_DOMAIN}/`,
